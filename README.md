@@ -68,9 +68,13 @@ Get-Help netsum -Examples                     # every tool has help and examples
 | Module | Commands | What it is |
 |---|---|---|
 | **Network** | 66 | IPv4 and IPv6 calculators, VLSM, route summary, device setup and troubleshooting pages, theory, and the CCNA, CCNP and CCIE pages. `netcmd` |
+| **Sql** | 2 | T-SQL basics and querying SQL Server from PowerShell (`Invoke-Sqlcmd`, Azure tokens). `sqlcmds` |
 | **AdminTools** | 21 | PC info, disks, network adapters, ping and DNS for many hosts, service restart, scheduled tasks, Hyper-V, remoting, Active Directory, a page on looking after servers from your own PC (`adsrv`), and build recipes (`adbuild`: a new domain, `addns`: DNS from one table, `addhcp`: DHCP scopes and failover, `adusers`: OUs, users and groups from tables, `adfiles`: file servers with shares, DFS and quotas). `admincmd` |
+| **Docker** | 1 | Cheat-sheets for Docker Desktop: run, images, Compose and Buildx (more coming). `dockercmd` |
 | **Unix** | 8 | Cheat-sheets for Unix and Linux: files, text, users, network, system. `unixcmd` |
+| **UnixApps** | 4 | Ansible, Puppet, Salt and Chef — short command sheets. Room for more apps later. `uacmd` |
 | **Markdown** | 4 | Cheat-sheets for writing Markdown: the basics, lists and links, code and tables, and the extras GitHub adds. `mdcmd` |
+| **Terraform** | 1 | Cheat-sheets for Terraform: install and the core workflow (more coming: variables, modules, remote state, Docker, cloud). `tfcmd` |
 | **WinTools** | 6 | Set IP address, DNS and computer name in one go, common Windows commands, how to install programs from the terminal (`winpkg`), and a list of free, checked programs you can install with one command (`winapps`, `wininst`). `wincmd` |
 | **TerminalPro.Core** | 5 | The shared engine: start page, cheat-sheet pages, search, `Write-Color`. |
 
@@ -181,7 +185,7 @@ The tests never touch your real Terminal settings or a real install.
 | `modules.psd1` | Modules to install (`Enabled = $true` or `$false`) |
 | `terminal/` | Windows Terminal settings template and images |
 | `profile/` | The PowerShell profile |
-| `modules/` | My own modules (AdminTools, Network with CCNA/CCNP/CCIE, Unix, Markdown, WinTools) |
+| `modules/` | My own modules (AdminTools, Docker, Network with CCNA/CCNP/CCIE, Unix, UnixApps, Markdown, Sql, Terraform, WinTools) |
 | `scripts/` | Example scripts that put the tools together (`Lab-HealthCheck.ps1`, `Client-NetCheck.ps1`); see `scripts/README.md` |
 | `notes/` | Notes, for example `PowerShell-Master.md` |
 | `tools/` | Helper for the author: `Convert-LegacySheet.ps1` turns an old cheat-sheet script into a sheet file |
@@ -197,7 +201,7 @@ Version 0.1.0, close to its first public release.
 **Works and is tested** (and run for real on Windows 11 with PowerShell 7):
 - the installer and uninstaller (portable PowerShell 7 from the official release, help files, modules, Terminal settings with a backup),
 - the profile, the start page (`home`) with the PC, network and disk overview and a menu of all modules,
-- six modules: AdminTools (21 commands), Network (66 commands, with CCNA, CCNP and CCIE pages), Unix, Markdown, WinTools and the shared engine TerminalPro.Core,
+- ten modules: AdminTools (21), Docker, Network (66, CCNA/CCNP/CCIE), Unix, UnixApps (Ansible/Puppet/Salt/Chef), Markdown, Sql, Terraform, WinTools and the shared engine TerminalPro.Core,
 - notes: `notes/PowerShell-Master.md`.
 
 **Known limits:**

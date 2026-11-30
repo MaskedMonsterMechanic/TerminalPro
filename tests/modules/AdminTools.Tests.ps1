@@ -34,7 +34,7 @@ if ($adapters.Count -gt 0) {
 
 # ---- Show-ModuleList reads the real modules
 $list = @(Show-ModuleList)
-Check 'Show-ModuleList finds every Terminal Pro module' ((($list.Name | Sort-Object) -join ',') -ceq 'AdminTools,Markdown,Network,Unix,WinTools')
+Check 'Show-ModuleList finds every Terminal Pro module' ((($list.Name | Sort-Object) -join ',') -ceq 'AdminTools,Docker,Markdown,Network,Sql,Terraform,Unix,UnixApps,WinTools')
 Check 'Show-ModuleList gives each module its index command'    (($list | Where-Object Name -eq 'Unix').Command -ceq 'Show-UnixCommands' -and ($list | Where-Object Name -eq 'AdminTools').Alias -ceq 'admincmd')
 
 # ---- fakes: they count and change nothing
