@@ -1,6 +1,8 @@
 # Terminal Pro
 
-A portable **PowerShell 7** setup for Windows, with a start page, a library of cheat-sheets (Cisco CCNA, CCNP and CCIE, Unix, Windows) and small admin and network tools that return real objects.
+A **Windows Terminal** setup for Windows, with a portable **PowerShell 7**, four Terminal profiles (PowerShell 7, Windows PowerShell, Command Prompt, Azure Cloud Shell), a start page, a library of cheat-sheets (Cisco CCNA, CCNP and CCIE, Unix, Windows, Terraform, Docker, SQL and more) and small admin and network tools that return real objects.
+
+It is built to look and feel best **inside Windows Terminal** (colours, profiles, the start page). PowerShell 7 is the main shell; the other profiles are there too.
 
 It lives in **one folder** and comes out again with **one command**.
 
@@ -33,9 +35,13 @@ If `install.ps1` is blocked by the execution policy, start it with `powershell -
 
 ## What you get
 
+### Windows Terminal settings (this is the home)
+
+The installer writes a Terminal settings template: PowerShell 7 first, then Windows PowerShell, Command Prompt and Azure Cloud Shell, each with its own image. Your previous `settings.json` is backed up and put back on uninstall. Open a **new Windows Terminal tab** after install — that is where Terminal Pro is meant to be used.
+
 ### A start page and a menu of modules
 
-Every new tab opens the start page above. Under the overview there is a list of all modules with the command that opens each one. Every page ends with a line that leads back (`home`).
+In the PowerShell 7 profile, every new tab opens the start page above. Under the overview there is a list of all modules with the command that opens each one. Every page ends with a line that leads back (`home`).
 
 ### Cheat-sheets that look like a terminal
 
