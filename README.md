@@ -77,6 +77,7 @@ Get-Help netsum -Examples                     # every tool has help and examples
 | **Sql** | 2 | T-SQL basics and querying SQL Server from PowerShell (`Invoke-Sqlcmd`, Azure tokens). `sqlcmds` |
 | **AdminTools** | 21 | PC info, disks, network adapters, ping and DNS for many hosts, service restart, scheduled tasks, Hyper-V, remoting, Active Directory, a page on looking after servers from your own PC (`adsrv`), and build recipes (`adbuild`: a new domain, `addns`: DNS from one table, `addhcp`: DHCP scopes and failover, `adusers`: OUs, users and groups from tables, `adfiles`: file servers with shares, DFS and quotas). `admincmd` |
 | **Docker** | 1 | Cheat-sheets for Docker Desktop: run, images, Compose and Buildx (more coming). `dockercmd` |
+| **AI** | 7 | Cheat-sheets for Cursor (Grok Build), Claude Desktop/Web/Code, Tripo Pro — install, daily use, context/harness/orchestration. `aicmd` |
 | **Unix** | 8 | Cheat-sheets for Unix and Linux: files, text, users, network, system. `unixcmd` |
 | **UnixApps** | 4 | Ansible, Puppet, Salt and Chef — short command sheets. Room for more apps later. `uacmd` |
 | **Markdown** | 4 | Cheat-sheets for writing Markdown: the basics, lists and links, code and tables, and the extras GitHub adds. `mdcmd` |
@@ -191,7 +192,7 @@ The tests never touch your real Terminal settings or a real install.
 | `modules.psd1` | Modules to install (`Enabled = $true` or `$false`) |
 | `terminal/` | Windows Terminal settings template and images |
 | `profile/` | The PowerShell profile |
-| `modules/` | My own modules (AdminTools, Docker, Network with CCNA/CCNP/CCIE, Unix, UnixApps, Markdown, Sql, Terraform, WinTools) |
+| `modules/` | My own modules (AdminTools, AI, Docker, Network with CCNA/CCNP/CCIE, Unix, UnixApps, Markdown, Sql, Terraform, WinTools) |
 | `scripts/` | Example scripts that put the tools together (`Lab-HealthCheck.ps1`, `Client-NetCheck.ps1`); see `scripts/README.md` |
 | `notes/` | Notes, for example `PowerShell-Master.md` |
 | `tools/` | Helper for the author: `Convert-LegacySheet.ps1` turns an old cheat-sheet script into a sheet file |
@@ -207,7 +208,7 @@ Version 0.1.0, close to its first public release.
 **Works and is tested** (and run for real on Windows 11 with PowerShell 7):
 - the installer and uninstaller (portable PowerShell 7 from the official release, help files, modules, Terminal settings with a backup),
 - the profile, the start page (`home`) with the PC, network and disk overview and a menu of all modules,
-- ten modules: AdminTools (21), Docker, Network (66, CCNA/CCNP/CCIE), Unix, UnixApps (Ansible/Puppet/Salt/Chef), Markdown, Sql, Terraform, WinTools and the shared engine TerminalPro.Core,
+- eleven modules: AdminTools (21), AI (7), Docker, Network (66, CCNA/CCNP/CCIE), Unix, UnixApps (Ansible/Puppet/Salt/Chef), Markdown, Sql, Terraform, WinTools and the shared engine TerminalPro.Core,
 - notes: `notes/PowerShell-Master.md`.
 
 **Known limits:**

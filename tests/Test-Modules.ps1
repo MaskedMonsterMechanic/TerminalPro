@@ -51,7 +51,7 @@ $global:TerminalProStartInfo = 'No-Such-Command-Here'
 $startText = Capture { Show-StartPage -NoClear }
 Remove-Variable TerminalProStartInfo -Scope Global -ErrorAction SilentlyContinue
 Check 'start page: header and PowerShell version' ($startText -match '- START' -and $startText -match 'PowerShell Version: \d')
-Check 'start page: lists every Terminal Pro module command' ($startText -match 'Show-AdminCommands' -and $startText -match 'Show-NetCommands' -and $startText -match 'Show-UnixCommands' -and $startText -match 'Show-WinToolsCommands')
+Check 'start page: lists every Terminal Pro module command' ($startText -match 'Show-AdminCommands' -and $startText -match 'Show-AiCommands' -and $startText -match 'Show-NetCommands' -and $startText -match 'Show-UnixCommands' -and $startText -match 'Show-WinToolsCommands')
 Check 'start page: does not list the engine itself' ($startText -notmatch 'TerminalPro.Core')
 Check 'start page: tells how to come back' ($startText -match 'home')
 
